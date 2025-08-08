@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 0 auto 20px auto;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .total {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .pay-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .pay-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Checkout Page</h2>
+
+    <table>
+        <tr>
+            <th>Book Name</th>
+            <th>Price (₹)</th>
+        </tr>
+        <tr>
+            <td>The seeker of nothing</td>
+            <td>399</td>
+        </tr>
+        <tr>
+            <td>Atomic habits</td>
+            <td>529</td>
+        </tr>
+        <tr>
+            <td>Rich Dad Poor Dad</td>
+            <td>350</td>
+        </tr>
+    </table>
+
+    <p class="total">Total: ₹1278</p>
+
+    <form action="thankyou.html">
+        <button class="pay-btn" type="submit">Pay Now</button>
+    </form>
+
+</body>
+</html>

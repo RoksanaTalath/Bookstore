@@ -1,0 +1,64 @@
+<html>
+    <head>
+        <style>
+            body{
+                background: linear-gradient(to right, #99cd0d,#feef12);
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .register-box{
+                background: #fff;
+                padding: 2rem;
+                border-radius: 1rem;
+                box-shadow: 0 0 15px rgba(0,0,0,0.2);
+                width: 100%;
+                max-width: 500px;
+            }
+            input[type="text"],
+            input[type="email"],
+            input[type="password"]{
+                padding: 20px;
+                width: 500px;
+                border: 2px solid black;
+                border-radius: 5px;
+                margin-bottom: 10px;
+                font-size: 16px;
+            }
+            button{
+                padding: 10px 20px;
+                background-color: green;
+                color: white;
+                border:none;
+                width: 100%;
+                max-width: 500px;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+
+            }
+            button:hover{
+                background-color: #bf1509;
+                color: pink;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="register-box">
+        <form id="registerFrom">
+            <h1 style="color: red">Register Form</h1>
+            <input type="text" id="name" placeholder="Enter your name"><br/>
+            <input type="email" id="emailid" placeholder="Enter emailid"><br/>
+            <input type="password" id="password" placeholder="Enter password"><br/>
+            <button type="submit">Index</button>
+
+        </form>
+   
+        <a href="register.html" style="text-decoration: none; color: #0000; font-size: 20px;">New user !! Sign up</a>
+
+    </body>
+</div>
+       
+</html>

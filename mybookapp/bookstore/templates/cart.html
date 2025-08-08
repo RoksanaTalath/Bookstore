@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin: 20px auto;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        h2, .total, .pay-button {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pay-button button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .pay-button button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h2>Checkout</h2>
+    <table>
+        <tr>
+            <th>Book Name</th>
+            <th>Price (₹)</th>
+        </tr>
+        <tr>
+            <td>The seeker of nothing</td>
+            <td>399</td>
+        </tr>
+        <tr>
+            <td>Atomic habits</td>
+            <td>529</td>
+        </tr>
+        <tr>
+            <td>Rich Dad Poor Dad</td>
+            <td>350</td>
+        </tr>
+    </table>
+
+    <div class="total">
+        <strong>Total: ₹1278</strong>
+    </div>
+
+    <div class="pay-button">
+        <form action="thankyou.html" method="post">
+            <button type="submit">Pay Now</button>
+        </form>
+    </div>
+</body>
+</html>
